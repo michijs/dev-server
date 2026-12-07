@@ -53,13 +53,13 @@
     "node": ">=14.16"
   },
   "dependencies": {
-    "@types/chrome": "^0.3.9",
+    "@types/chrome": "^0.3.10",
     "colorthief": "3.5.0",
     "@types/web-app-manifest": "1.0.9",
     "esbuild": "0.28.2",
     "node-watch": "0.7.4",
     "open": "11.0.4",
-    "playwright-core": "1.65.1",
+    "playwright-core": "1.65.2",
     "sharp": "0.35.6",
     "yargs": "18.2.0"
   }
